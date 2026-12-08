@@ -73,6 +73,8 @@ docker compose ps
 
 **Resultado obtenido**
 
+<img width="1146" height="356" alt="image" src="https://github.com/user-attachments/assets/df89cfe9-40fa-49e2-98d6-de9cdeac0098" />
+
 ### 2. Redirección forzada HTTP -> HTTPS
 
 | Comando a ejecutar | Resultado esperado |
@@ -80,6 +82,8 @@ docker compose ps
 | `curl -I --resolve app.daw.local:80:127.0.0.1 http://app.daw.local/api/health` | Código de respuesta `HTTP/1.1 301 Moved Permanently` con la cabecera `Location: https://app.daw.local/api/health`. |
 
 **Resultado obtenido**
+
+<img width="663" height="173" alt="image" src="https://github.com/user-attachments/assets/74c593e8-2561-4e64-9c69-84d178fddc23" />
 
 ### 3. Handshake TLS, certificado y seguridad
 
@@ -89,6 +93,12 @@ docker compose ps
 
 **Resultado obtenido**
 
+Parte 1
+<img width="972" height="565" alt="image" src="https://github.com/user-attachments/assets/5395b8d1-7e57-4db8-bd15-ac1d7fe61d14" />
+
+Parte 2
+<img width="513" height="687" alt="image" src="https://github.com/user-attachments/assets/9e64ebef-dedf-414f-8afc-a401abd3cd76" />
+
 ### 4. Cooperación Proxy -> App
 
 | Comando a ejecutar | Resultado esperado |
@@ -96,6 +106,8 @@ docker compose ps
 | `curl -ks --resolve app.daw.local:443:127.0.0.1 https://app.daw.local/api/info` | Objeto JSON con `"protocolo_recibido": "https"` y `"x-forwarded-proto": "https"`, confirmando la correcta interpretación del proxy. |
 
 **Resultado obtenido**
+
+<img width="1151" height="53" alt="image" src="https://github.com/user-attachments/assets/676a8650-5a23-48fb-948b-3d5fff791956" />
 
 ### 5. Aislamiento de red y usuario sin privilegios
 
@@ -105,6 +117,8 @@ docker compose ps
 
 **Resultado obtenido**
 
+<img width="620" height="69" alt="image" src="https://github.com/user-attachments/assets/52d8f2eb-75de-454e-bd6e-0a28318bf8ee" />
+
 ### 6. Registros estructurados en JSON
 
 | Comando a ejecutar | Resultado esperado |
@@ -112,3 +126,5 @@ docker compose ps
 | `tail -n 5 logs/nginx/app_access.json.log` | Líneas de log en formato JSON estricto con campos `request_time`, `upstream_addr`, `status`, etc., perfectamente parseables. |
 
 **Resultado obtenido**
+
+<img width="1150" height="93" alt="image" src="https://github.com/user-attachments/assets/3795b7e1-6287-4ceb-8b14-5b733c93c6a7" />
