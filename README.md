@@ -96,7 +96,7 @@ docker compose ps
 Parte 1
 <img width="972" height="565" alt="image" src="https://github.com/user-attachments/assets/5395b8d1-7e57-4db8-bd15-ac1d7fe61d14" />
 
-Parte 2
+Parte 2\
 <img width="513" height="687" alt="image" src="https://github.com/user-attachments/assets/9e64ebef-dedf-414f-8afc-a401abd3cd76" />
 
 ### 4. Cooperación Proxy -> App
